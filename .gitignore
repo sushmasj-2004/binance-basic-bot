@@ -1,0 +1,15 @@
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+
+# logs / IDE / OS
+bot.log
+.vscode/
+.idea/
+.DS_Store
